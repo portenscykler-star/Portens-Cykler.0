@@ -1,0 +1,55 @@
+PORTENS CYKLER - WEBSITE2
+==========================
+
+Status: ✅ Grundstruktur klar
+
+OPRETTET:
+---------
+- index.html (komplet struktur, ligner hundestedcykler.dk)
+- styles.css (grøn/hvid tema - ingen orange)
+- script.js (mobilmenu, kontaktformular, cookie-banner, FAQ)
+
+ÆNDRINGER LAVET:
+----------------
+✅ Navn: "Portens Cykler"
+✅ Farver: Grøn/hvid tema (erstattet orange)
+✅ Fjernet: "Hvad kunder siger" / Trustpilot sektion
+✅ Tomme felter til: Kontaktinfo, åbningstider, priser
+
+HVAD DER MANGLER AT UDFYLDE:
+-----------------------------
+1. KONTAKTINFO (i index.html, kontakt-sektionen):
+   - Telefon nummer
+   - Email adresse
+   - Fysisk adresse
+
+2. ÅBNINGSTIDER (i index.html, kontakt-sektionen):
+   - Ugentlige åbningstider
+   - Eventuelle sæsonvariationer
+
+3. PRISER (i index.html, "Om os"-sektionen):
+   - Service eftersyn pris (old-price og new-price)
+
+4. EMAIL I SCRIPT.JS:
+   - Åbn script.js og find: const CONTACT_EMAIL = ""
+   - Indsæt din email adresse der
+
+5. EVENTUELT:
+   - Tilpas tekst til Portens Cykler
+   - Tilføj billeder/logo hvis nødvendigt
+   - Tilpas lokation/område information
+
+HVORDAN ÅBNER JEG DEN:
+----------------------
+- Dobbeltklik på index.html i Finder
+- Eller højreklik → "Åbn med" → Browser
+- Eller brug: open Website2/index.html i terminalen
+
+NOTER TIL NÆSTE UGE:
+--------------------
+- Alle filer er klar til redigering
+- Strukturen er identisk med hundestedcykler.dk
+- Farverne er allerede skiftet til grøn/hvid
+- Bare udfyld de tomme felter når du er klar!
+
+
